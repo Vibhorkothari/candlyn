@@ -1,0 +1,155 @@
+/* Logo Component Styles */
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.logo-container:hover {
+  transform: translateY(-2px);
+}
+
+.logo-image {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.logo-image:hover {
+  transform: scale(1.05);
+}
+
+.logo-image.size-large {
+  height: 120px;
+}
+
+.logo-image.size-medium {
+  height: 80px;
+}
+
+.logo-image.size-small {
+  height: 60px;
+}
+
+.fallback-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #F4A6C7;
+  margin: 0;
+  letter-spacing: 2px;
+  line-height: 1;
+  text-align: center;
+}
+
+.brand-name.is-white {
+  color: white;
+}
+
+.brand-name.size-large {
+  font-size: 3.5rem;
+}
+
+.brand-name.size-medium {
+  font-size: 2.5rem;
+}
+
+.brand-name.size-small {
+  font-size: 1.8rem;
+}
+
+.tagline {
+  font-family: 'Dancing Script', cursive;
+  font-size: 0.9rem;
+  color: #F4A6C7;
+  margin-top: -6px;
+  font-weight: 500;
+  opacity: 0.95;
+  text-align: center;
+  margin-left: 15px;
+}
+
+.tagline.is-white {
+  color: white;
+}
+
+.tagline.size-large {
+  font-size: 1.2rem;
+  margin-top: -8px;
+  margin-left: 20px;
+}
+
+.tagline.size-medium {
+  font-size: 0.9rem;
+  margin-top: -6px;
+  margin-left: 15px;
+}
+
+.tagline.size-small {
+  font-size: 0.75rem;
+  margin-top: -4px;
+  margin-left: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .brand-name.size-large {
+    font-size: 3rem;
+  }
+  
+  .brand-name.size-medium {
+    font-size: 2rem;
+  }
+  
+  .brand-name.size-small {
+    font-size: 1.5rem;
+  }
+  
+  .tagline.size-large {
+    font-size: 1rem;
+  }
+  
+  .tagline.size-medium {
+    font-size: 0.8rem;
+  }
+  
+  .tagline.size-small {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-name.size-large {
+    font-size: 2.5rem;
+  }
+  
+  .brand-name.size-medium {
+    font-size: 1.75rem;
+  }
+  
+  .brand-name.size-small {
+    font-size: 1.25rem;
+  }
+  
+  .tagline.size-large {
+    font-size: 0.9rem;
+  }
+  
+  .tagline.size-medium {
+    font-size: 0.75rem;
+  }
+  
+  .tagline.size-small {
+    font-size: 0.65rem;
+  }
+}

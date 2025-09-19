@@ -1,0 +1,7 @@
+/* Import all admin-specific CSS files */
+
+@import './admin/AdminLayout.css';
+@import './admin/AdminDashboard.css';
+@import './admin/AdminLogin.css';
+@import './admin/AdminProducts.css';
+@import './admin/AdminOrders.css';

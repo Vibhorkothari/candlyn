@@ -1,0 +1,6 @@
+/* Import all component-specific CSS files */
+
+@import './components/Header.css';
+@import './components/Footer.css';
+@import './components/Logo.css';
+@import './components/ProductCard.css';
